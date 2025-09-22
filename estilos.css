@@ -1,0 +1,19 @@
+h1{color:black;
+font-family: 'Courier New', Courier, monospace;
+text-indent: 30%;
+ background-color: darksalmon;
+ margin: 00px 00px 00px 000px;
+
+}
+h2{
+    color: red; 
+     text-indent: 5%;  
+     text-decoration: underline;
+}
+
+body { background-image: url(https://images5.alphacoders.com/436/436482.jpg);
+background-repeat: no-repeat;
+background-size: cover
+;}
+
+    
